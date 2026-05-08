@@ -1,0 +1,55 @@
+{
+  "project": {
+    "name": "COVID-19 Global Analysis Using PySpark",
+    "version": "1.0",
+    "description": "End-to-End Data Analytics Pipeline",
+    "created": "2024-01-01",
+    "last_updated": "2026-05-07"
+  },
+  "spark_config": {
+    "app_name": "COVID-19 Analytics Pipeline",
+    "adaptive_execution": true,
+    "partitions": "auto",
+    "memory": "4g"
+  },
+  "data": {
+    "encoding": "utf-8",
+    "delimiter": ",",
+    "header": true,
+    "infer_schema": true,
+    "date_format": "yyyy-MM-dd"
+  },
+  "processing": {
+    "batch_size": 1000,
+    "checkpoint_enabled": false,
+    "caching": true,
+    "compression": "snappy"
+  },
+  "output": {
+    "formats": ["csv", "parquet"],
+    "compression_codec": "snappy",
+    "mode": "overwrite",
+    "visualization_dpi": 100,
+    "visualization_format": "png"
+  },
+  "analysis": {
+    "modules": 10,
+    "tasks": 21,
+    "visualizations": 18,
+    "tables": 3
+  },
+  "reporting": {
+    "enable_summary": true,
+    "enable_statistics": true,
+    "save_reports": true,
+    "report_format": "markdown"
+  },
+  "directories": {
+    "datasets": "datasets/",
+    "results": "results/",
+    "visualizations": "visualizations/",
+    "notebooks": "notebooks/",
+    "reports": "reports/",
+    "config": "config/"
+  }
+}
